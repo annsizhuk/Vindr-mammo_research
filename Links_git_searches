@@ -1,0 +1,34 @@
+Гиты, связанные с датасетом:
+1. https://github.com/hebamuhamed/Breast-Cancer-Detection
+Detection of breast cancer in mammograms from VinDr-Mammo,
+This projects uses this dataset as a binary classification between the first two BI-RADS
+as benign and the last three BI-RADS as malignant.
+
+2. https://github.com/dpetrini/prepare_datasets
+Prepare datasets for medical images
+
+3. https://github.com/rabiaedayilmaz/vindr-mammo/tree/main
+Baseline for Breast Mass Detection via BI-RADS Score by Using YOLO Models
+
+4. https://github.com/85675/MLSE-FML
+MLSE-FML: Mammogram Classification with Multi-Level Semantic Extraction and Focal Margin Loss
+
+5. https://github.com/Sohyu1/Mammo-Clustering/tree/main
+No description
+
+6. https://github.com/Kheiron-Medical/mammo-net
+This code repository aims to facilitate reproducibility of research results involving deep learning models
+for breast cancer detection in digital mammography. The code demonstrates the training and testing of
+state-of-the-art convolutional neural networks which build the core component of most commercially
+available breast cancer AI systems. The default model in the code base is a ResNet-18, but this can
+be easily adjusted to higher capacity models (e.g., ResNet-50). The training routine implements
+state-of-the-art data augmentation techniques including photometric and geometric transformations
+that are randomly applied to the training images to improve the model robustness and generalization
+to unseen data.
+
+7. https://github.com/Kien-Trang/MANGA-YOLO
+
+8. https://github.com/bahadirsensoz/VinDr-Mammo
+
+9. https://github.com/vinbigdata-medical/vindr-mammo?tab=readme-ov-file
+
